@@ -1,5 +1,7 @@
 # AI-Driven Reservoir Production Forecasting
 
+live app:https://reservoir--forecast.streamlit.app/
+
 > **Educational project using synthetic data.** The results demonstrate
 > a forecasting workflow and are not validated for real-field or
 > operational decisions.
