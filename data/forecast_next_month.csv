@@ -1,0 +1,13 @@
+Well_ID,last_actual_oil_rate,persistence,arps,linear_regression,random_forest,method_used,forecast,lower_80,upper_80,forecast_month,note
+W-01,87.8,87.8,85.7,88.7,84.4,arps,85.7,79.9,89.8,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-02,89.5,89.5,88.1,89.6,87.1,arps,88.1,82.1,92.3,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-03,84.4,84.4,88.3,83.9,80.6,arps,88.3,82.4,92.6,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-04,68.0,68.0,64.2,66.6,75.6,arps,64.2,59.9,67.3,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-05,207.6,207.6,197.0,193.8,190.9,arps,197.0,183.7,206.4,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-06,94.8,94.8,93.3,88.1,85.0,arps,93.3,87.0,97.8,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-07,222.3,222.3,197.0,214.3,214.2,arps,197.0,183.7,206.4,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-08,159.0,159.0,158.7,155.8,153.6,arps,158.7,148.0,166.4,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-09,176.6,176.6,176.5,173.4,175.6,arps,176.5,164.6,185.0,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-10,166.4,166.4,172.3,167.0,170.9,arps,172.3,160.7,180.6,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-11,161.5,161.5,153.1,152.5,157.1,arps,153.1,142.7,160.4,2026-01-31,Estimate from synthetic data. Not for operational decisions.
+W-12,159.6,159.6,154.4,150.3,153.9,arps,154.4,144.0,161.9,2026-01-31,Estimate from synthetic data. Not for operational decisions.

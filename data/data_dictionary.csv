@@ -1,0 +1,20 @@
+Column_Name,Engineering_Meaning,Unit,Variable_Type,Project_Role,Forecast_Time_Availability,Derived_from,Actual_Data_Type
+Well_ID,Unique name of each well,none,Static,Identifier,Known; grouping key only,-,object
+Production_Date,Month-end date of the record,date,Dynamic,Time index,Known,-,datetime64[ns]
+Month_No,Month number within each well (1 to 24),month,Dynamic,Time index,Known,-,int64
+Porosity_pct,Share of rock volume that is pore space,%,Static,Input,Known before forecast,-,float64
+Permeability_mD,How easily fluid flows through the rock,mD,Static,Input,Known before forecast,-,float64
+Sw_pct,Water saturation (share of pore space with water),%,Static in this dataset,Input,Known; verify,-,float64
+Sg_pct,Gas saturation (share of pore space with gas),%,Static in this dataset,Input,Known; verify,-,float64
+So_pct,Oil saturation (share of pore space with oil),%,Static in this dataset,Input,Known; verify,100 - Sw_pct - Sg_pct,float64
+Pi_psi,Initial reservoir pressure,psi,Static,Input,Known before forecast,-,int64
+Pressure_psi,Measured reservoir pressure,psi,Dynamic,Input,"Current month only; 5 values missing, use filled version",-,float64
+Oil_rate_STBd,Average oil production rate for the month,STB/day,Dynamic,Target and input,Next month = target; current month = input,-,float64
+Water_rate_STBd,Average water production rate,STB/day,Dynamic,Input,Current month only,-,float64
+Gas_rate_Mscfd,Average gas production rate,Mscf/day (verify),Dynamic,Input,Current month only,-,float64
+Monthly_Oil_STB,Oil produced during the month,STB,Dynamic,Input (redundant),Current month only,Oil_rate_STBd x days in month,int64
+Cum_Oil_STB,Total oil produced since the first month,STB,Dynamic,Input (redundant),Current month only; never next month's,Running total of Monthly_Oil_STB,int64
+Water_cut_pct,Share of produced liquid that is water,%,Dynamic,Input (redundant),Current month only,Water_rate / (Water_rate + Oil_rate),float64
+OOIP_STB,Original oil in place (estimate),STB,Static,Input,Known before forecast,-,int64
+Pressure_was_missing,True where Pressure_psi was missing and later filled,True/False,Dynamic,Input (flag),Known at end of month,Pressure_psi,bool
+Pressure_psi_ffill,Pressure with gaps filled from the previous month,psi,Dynamic,Input,Current month only,Pressure_psi (forward fill),float64
